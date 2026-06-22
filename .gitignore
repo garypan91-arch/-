@@ -1,0 +1,8 @@
+.DS_Store
+.env
+node_modules/
+outputs/*.md
+outputs/*.json
+!outputs/.gitkeep
+!raw/.gitkeep
+!wiki/.gitkeep

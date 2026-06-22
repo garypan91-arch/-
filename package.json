@@ -1,0 +1,17 @@
+{
+  "name": "ai-wiki-knowledge-base",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A zero-dependency AI-first wiki knowledge base.",
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs",
+    "lint:wiki": "node server.mjs --lint",
+    "index": "node server.mjs --print-state",
+    "smoke:test": "node server.mjs --smoke-test"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

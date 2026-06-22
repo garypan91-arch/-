@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>字节 IPO / 期权监控</title>
+    <link rel="stylesheet" href="/bytedance-monitor.css" />
+  </head>
+  <body>
+    <main class="monitor-shell">
+      <header class="monitor-head">
+        <div>
+          <p class="eyebrow">ByteDance Monitor</p>
+          <h1>字节 IPO / 期权</h1>
+        </div>
+        <div class="head-actions">
+          <span id="updatedAt" class="status-pill">等待数据</span>
+          <button id="refreshBtn" class="icon-button" type="button" aria-label="刷新">刷新</button>
+        </div>
+      </header>
+
+      <section class="price-strip" aria-label="期权价格">
+        <div class="hero-signals">
+          <span id="heroPrediction">上市信号</span>
+          <span id="heroUpdatedAt">等待更新</span>
+        </div>
+        <div class="price-main">
+          <span id="priceLabel">期权价</span>
+          <div id="priceValue" class="price-values">--</div>
+        </div>
+        <div class="price-copy">
+          <p id="priceReference">正在读取公开数据。</p>
+          <p id="priceNote">公开渠道通常不披露个人期权价格。</p>
+        </div>
+      </section>
+
+      <div class="content-grid">
+        <section class="news-section" aria-label="最新消息">
+          <div class="section-line">
+            <p class="section-title">最新消息</p>
+            <button id="historyToggle" class="text-button" type="button" aria-expanded="false">
+              历史消息
+              <span id="historyCount">0</span>
+            </button>
+          </div>
+
+          <article id="newsDetail" class="news-detail">
+            <p class="empty">正在加载。</p>
+          </article>
+
+          <aside id="historyPanel" class="history-panel is-hidden" aria-label="历史消息列表">
+            <div class="history-head">
+              <span>历史消息</span>
+              <button id="historyClose" class="mini-button" type="button">收起</button>
+            </div>
+            <div id="historyList" class="history-list"></div>
+          </aside>
+        </section>
+
+        <section class="operation-section" aria-label="最佳期权操作">
+          <div class="section-line">
+            <p class="section-title">上市预测 / 期权操作</p>
+            <span id="predictionConfidence" class="status-pill">--</span>
+          </div>
+          <div class="operation-grid">
+            <div>
+              <span class="mini-label">上市预测</span>
+              <strong id="predictionLabel">--</strong>
+              <p id="predictionWindow">--</p>
+              <p id="predictionRationale">--</p>
+            </div>
+            <div>
+              <span class="mini-label">建议动作</span>
+              <strong id="recommendationAction">--</strong>
+              <p id="recommendationReason">--</p>
+              <ul id="recommendationChecklist"></ul>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <footer class="monitor-foot">
+        <span id="refreshStatus">自动刷新中</span>
+        <span id="disclaimer">仅供信息监控，不构成投资建议。</span>
+      </footer>
+    </main>
+
+    <script type="module" src="/bytedance-monitor.js"></script>
+  </body>
+</html>

@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Wiki 知识库</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand-block">
+          <p class="eyebrow">AI Wiki</p>
+          <h1>知识库工作台</h1>
+          <p class="hero-copy">Raw 是证据层，Wiki 是持续维护的知识层。每次导入资料和提出问题，系统都会优先整理并更新这层中间知识库。</p>
+        </div>
+        <div class="stats-strip" id="heroMetrics"></div>
+      </header>
+
+      <div class="workspace-grid">
+        <aside class="sidebar panel">
+          <div class="panel-head">
+            <div>
+              <p class="panel-kicker">Library</p>
+              <h2>文档</h2>
+            </div>
+            <span class="pill" id="docCountPill">0 文档</span>
+          </div>
+
+          <input id="docFilterInput" class="text-input" type="search" placeholder="搜索标题或路径" />
+
+          <div class="segmented" id="collectionFilter">
+            <button class="is-active" data-filter="all">全部</button>
+            <button data-filter="wiki">Wiki</button>
+            <button data-filter="raw">Raw</button>
+          </div>
+
+          <div id="docList" class="doc-list"></div>
+        </aside>
+
+        <main class="main-column">
+          <section class="panel ingest-panel">
+            <div class="panel-head">
+              <div>
+                <p class="panel-kicker">Ingest</p>
+                <h2>提交原始资料</h2>
+              </div>
+              <span class="pill">写入 raw/uploads</span>
+            </div>
+
+            <p class="ingest-copy">支持 `pdf / txt / md / png / jpg`。文档会直接进入 `raw/uploads/`，图片会作为原始资产保存；勾选后会顺手维护知识层。</p>
+
+            <div class="ingest-actions">
+              <button id="pickUploadBtn" class="ghost-button" type="button">选择文件</button>
+              <button id="uploadBtn" class="accent-button" type="button">提交到 Raw</button>
+              <label class="check-inline">
+                <input id="syncAfterUpload" type="checkbox" checked />
+                上传后维护知识层
+              </label>
+            </div>
+
+            <input
+              id="uploadInput"
+              class="file-input-hidden"
+              type="file"
+              multiple
+              accept=".pdf,.txt,.md,.markdown,.png,.jpg,.jpeg"
+            />
+
+            <div id="uploadFileList" class="upload-file-list empty-state">还没有选择文件。</div>
+            <div id="uploadStatus" class="upload-status empty-state">新资料提交后会显示落盘路径，以及是否已经进入可检索的知识层。</div>
+          </section>
+
+          <section class="panel viewer-panel">
+            <div class="panel-head">
+              <div>
+                <p class="panel-kicker" id="activeDocSection">空知识库</p>
+                <h2 id="activeDocTitle">等待导入资料</h2>
+              </div>
+              <div class="viewer-actions">
+                <button id="syncBtn" class="ghost-button">维护知识层</button>
+              </div>
+            </div>
+
+            <div id="activeDocMeta" class="meta-strip"></div>
+            <article id="docContent" class="markdown-body empty-state">
+              把资料放进 `raw/` 后，这里会先显示原文，再逐步沉淀成 `wiki/` 里的概览页、主题页、流程页和来源摘要页。
+            </article>
+          </section>
+
+          <section class="panel ask-panel">
+            <div class="panel-head">
+              <div>
+                <p class="panel-kicker">Ask</p>
+                <h2>AI 问答</h2>
+              </div>
+              <span class="pill" id="modelBadge">本地 fallback</span>
+            </div>
+
+            <textarea
+              id="questionInput"
+              class="prompt-box"
+              placeholder="例如：请整合已有图和知识页，画出办公网、ToC、Tob、内场 IDC 之间的拓扑，并标出控制点和边界"
+            ></textarea>
+
+            <div class="ask-actions">
+              <button id="askBtn" class="accent-button">提问知识库</button>
+              <button id="diagramBtn" class="ghost-button">生成图示</button>
+              <button class="ghost-button" data-detail-toggle="retrieval">查看检索证据</button>
+              <button class="ghost-button" data-detail-toggle="graph">查看关系图</button>
+            </div>
+
+            <div id="answerStatus" class="maintenance-banner is-hidden"></div>
+            <div id="answerBox" class="answer-box empty-state">导入资料后，这里会优先显示基于知识层的结构化回答，必要时再回到 raw 追证。</div>
+          </section>
+
+          <section id="detailPanel" class="panel detail-panel is-hidden">
+            <div class="panel-head">
+              <div>
+                <p class="panel-kicker">Detail</p>
+                <h2 id="detailTitle">细节面板</h2>
+              </div>
+              <button id="closeDetailBtn" class="ghost-button">收起</button>
+            </div>
+
+            <section id="detail-retrieval" class="detail-section is-hidden">
+              <div class="detail-section-head">
+                <h3>检索证据</h3>
+              </div>
+              <div id="retrievalList" class="retrieval-list empty-state">还没有检索结果。</div>
+            </section>
+
+            <section id="detail-graph" class="detail-section is-hidden">
+              <div class="detail-section-head">
+                <h3>知识关系图</h3>
+              </div>
+              <div id="graphCanvas" class="graph-canvas empty-state">当前还没有知识节点。</div>
+            </section>
+
+            <section id="detail-sync" class="detail-section is-hidden">
+              <div class="detail-section-head">
+                <h3>知识层维护结果</h3>
+              </div>
+              <div id="syncSummary" class="lint-summary empty-state">点击“维护知识层”后，这里会显示新增沉淀的来源摘要，以及重建的索引、概览和日志。</div>
+            </section>
+          </section>
+        </main>
+      </div>
+    </div>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

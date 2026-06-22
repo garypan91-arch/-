@@ -1,0 +1,326 @@
+{
+  "version": 1,
+  "title": "字节 IPO / 期权监控",
+  "updatedAt": "2026-06-22T07:43:23.819Z",
+  "asOf": "2026-06-22",
+  "refreshCadenceMinutes": 30,
+  "price": {
+    "label": "期权回购价",
+    "value": "在职 $229.50 / 离职 $201.96",
+    "reference": "公开报道口径：字节跳动新一轮期权回购价格再创新高：在职每股 229.5 美元，离职每股 201.96 美元 - 新浪财经",
+    "note": "该价格仍需以公司正式回购窗口、个人归属和税务口径确认。",
+    "confidence": "low",
+    "sourceTitle": "字节跳动新一轮期权回购价格再创新高：在职每股 229.5 美元，离职每股 201.96 美元 - 新浪财经",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xajNpRE1SVUllQXVBaFpCQTNYaUFlcFZSeE0tb29ZT0JCQk1URUN3V1ZKMmxXZVFkSGZfMHZPSGdsQzZxZXhQdHBTaFR2V0stUzVwdDljSm1uS3ZwTU9td040bHVISnB2NTd3R2Z6ekNyNkxHVWw3OVRMYzFkUEk?oc=5"
+  },
+  "latest": {
+    "id": "monitor-f939395f70e9",
+    "date": "2026-06-22T05:01:51.000Z",
+    "title": "日经：字节跳动暂不考虑上市 估值有望破万亿美元 - cnBeta.COM",
+    "source": "cnBeta.COM",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OQ2RwV0dEemJoSEJ6TDh6ZF9DZmVEcTdhVjgtRk00ak1lTkU3RlI5QmNzb2N2bjctZTA3RWN6TElQQXF1b0o0U2lhWTdJOUdRLUE?oc=5",
+    "summary": "日经：字节跳动暂不考虑上市 估值有望破万亿美元 cnBeta.COM",
+    "impact": "该消息压低短期 IPO 预期；期权操作更应以回购窗口和现金流为主，而不是押注近期上市。",
+    "category": "ipo",
+    "confidence": "low"
+  },
+  "history": [
+    {
+      "id": "monitor-eeb0a591b494",
+      "date": "2026-06-22T01:58:24.000Z",
+      "title": "消息称字节跳动暂不考虑上市 - 搜狐网",
+      "source": "搜狐网",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOa2ZSbElIaDE0NzdSUkUxN0I1R2ktLVFoVmdCTEJEVktHT0Ezd0ZOQTJOYzJLeXZwVlFIYnB0TGU4TVZMNnRkcjVSYjE3UGpQODdYLVlXX2V1LWJZZDBLbGpKUmZSTWF6SDd3dzNBLTFzTHU3WTBVS1dYQTdPOS1yOGliNUtPWE1E?oc=5",
+      "summary": "消息称字节跳动暂不考虑上市 搜狐网",
+      "impact": "该消息压低短期 IPO 预期；期权操作更应以回购窗口和现金流为主，而不是押注近期上市。",
+      "category": "ipo",
+      "confidence": "low"
+    },
+    {
+      "id": "monitor-412da19e6d8a",
+      "date": "2026-06-21T20:05:00.000Z",
+      "title": "ByteDance sidelines listing as China's first $1 trillion valuation nears - Nikkei Asia",
+      "source": "Nikkei Asia",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPS1dUODJTVU1QVmE5bnBBaDhSRFhtdVRpaXh0X3BVSG5ZM2dBNmo2OERZV1MtLWZaR3h0c19GX3lvak1kSHhhZUhSX1VXclpNakNnejRWTTE3T0RKYUJSWHFFdklMaGdXbW50elAwQlZpTGNPTFA3VW42WVgxZjNPSXBuWUdDcTBJODc2b1E5TXkzVGs1RzVHajZtLVhRbFFOd0loZDlR?oc=5",
+      "summary": "ByteDance sidelines listing as China's first $1 trillion valuation nears Nikkei Asia",
+      "impact": "该消息压低短期 IPO 预期；期权操作更应以回购窗口和现金流为主，而不是押注近期上市。",
+      "category": "ipo",
+      "confidence": "medium"
+    },
+    {
+      "id": "monitor-929176a82b41",
+      "date": "2026-06-18T21:17:44.000Z",
+      "title": "Baidu’s (BIDU) Kunlunxin Chip Unit Draws ByteDance Interest Ahead of Potential IPO - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQckVFeW43Y0Zpb0h0TTRLeEdMb05lSGtQRmp4MnBkNG9nU3gwYzZmRUM2dGJCOFBIVVJScnJMMUxnU25YVGVFTjV0S2hWejRGWlk2TFhEYzNZQzJBX2cwTkd2SG16YzltbW81aVlMSjYybHNjSlc0SUdWMWZHUzQtTlJ0Y1RzeXI3bWtGMHdTZTFTZHZ1Q25JRzV3?oc=5",
+      "summary": "Baidu’s (BIDU) Kunlunxin Chip Unit Draws ByteDance Interest Ahead of Potential IPO Yahoo Finance",
+      "impact": "与 IPO 预期相关，但需要确认是否出现正式文件。",
+      "category": "ipo",
+      "confidence": "low"
+    },
+    {
+      "id": "monitor-d084583803fe",
+      "date": "2026-06-18T17:00:00.000Z",
+      "title": "TikTok owner ByteDance sets valuation at over $330 billion as revenue grows, sources say",
+      "source": "Bing News",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6a38e79bddf84f7d810e5571cfd70709&url=https%3a%2f%2fwww.asahi.com%2fajw%2farticles%2f15992668&c=14374335387555910697&mkt=ja-jp",
+      "summary": "HONG KONG--ByteDance, the owner of short-video app TikTok, is set to launch a new employee share buyback that will value the Chinese technology giant at more than $330 billion, driven by continued ...",
+      "impact": "回购是员工期权/股份更直接的流动性参考；关键是回购价是否覆盖行权价、税费和汇率成本。",
+      "category": "buyback",
+      "confidence": "low"
+    },
+    {
+      "id": "monitor-cd90d7f1bc34",
+      "date": "2026-06-14T13:31:19.000Z",
+      "title": "“近亿元年薪入职字节”刷屏？官方回应：假的，但四年后未必不可能|字节跳动|抖音|李亮|DeepSeek|期权_手机新浪网 - 新浪财经",
+      "source": "新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMirwVBVV95cUxNQmpVSVZwa0RUbG5xeHRManQ1dnFVQVVtVDNoa3Rvc3BuY3d4Y21aYU9CWlhPNjU5QW1CMVpISG9adUhobk1ZbzFLSXE1VC1wWWlFWUFGVWdVZE1IdFZvMDEyRkpHQXJFaU43eVhPbDN5enY2aWZsN2xiYTdZbmxIVm1RWDBkSzBfNXd2U2pMOW9vQmdGczBiQTlXQVRodHhuUHRwMEJhLVc2SXNHWk5kcXg0VGpYVUVuRVdlNXl3c0RXcTZhMXZ6NlJTdlJFUHp6OGZ3ek9kVlRTcGhyeEFFaGR3YkNoc2NWM2tpWUJKaURBX3U4N0JpcVpzRW5aNlZGZkZrZUVteUZ5bV82MGdTQjVQdHVjMzBYYVllSUx1ZkdkLWZlTURiMEwtV21tZDJBX1NMN0pYdDJ3QXdINk1uemlPSVRYc2hvU0xoVlI0SnV1Uzlyak9OWUtZalJpLVdwS2VCQWhycnVsVC11TlRMVEc1QXNzYlpybzFIM0JSMnprbDZOUHYzSkMwdG1LZlFCcVlldXBpZXV2OEt5MHV1TDVPVktoZ0g5M2MxTHR5SnNYSzVsX2M1Mmxjc01DUVcyb25ZMGl3Nm52R25aZ01USFJ2ZVhacmlXTkZUSEJxNWowR3NUZmRjNk1nV2pnalR0MTR3QU4tclV0cDdNR0EweUI2LTFEaERfLWdXd0VMX2pTN2duanBrQkNJT3gwNFo0cXRmT0xHc2lQZFhyeWhuQ2puUFpsbElQYkNjZDRFdGR0Qm1USGVMSWNPQWhRSGN4clNrMGVCNjB0bC1mRE4zSUV0R2JuaEljU0NmUXVya293TzI1Y3pLMnVMUGdSLVhmN1RxbkFMZE1pVGFlODdpckZLRzRtMVpjQ1RFTk1kYk1rOFlSVlpyekxTYmx1bGc?oc=5",
+      "summary": "“近亿元年薪入职字节”刷屏？官方回应：假的，但四年后未必不可能|字节跳动|抖音|李亮|DeepSeek|期权_手机新浪网 新浪财经",
+      "impact": "回购是员工期权/股份更直接的流动性参考；关键是回购价是否覆盖行权价、税费和汇率成本。",
+      "category": "buyback",
+      "confidence": "low"
+    },
+    {
+      "id": "monitor-7fe352deb33e",
+      "date": "2026-06-03T02:04:00.000Z",
+      "title": "Zhang Yiming overtakes Mukesh Ambani as ByteDance valuation surges",
+      "source": "Bing News",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6a38e79bddf84f7d810e5571cfd70709&url=https%3a%2f%2fwww.thehindubusinessline.com%2fnews%2fzhang-yiming-overtakes-mukesh-ambani-as-bytedance-valuation-surges%2farticle71055387.ece&c=14648325498280802249&mkt=ja-jp",
+      "summary": "Zhang Yiming surpassed Mukesh Ambani to become Asia’s second-richest person after a rise in ByteDance Ltd.’s valuation and further progress in the Chinese firm’s AI ambitions. Zhang’s net worth ...",
+      "impact": "估值上行会提高纸面价值，但二级市场成交不等于个人可兑现期权价格。",
+      "category": "valuation",
+      "confidence": "low"
+    },
+    {
+      "id": "monitor-9bc1b03794ca",
+      "date": "2026-05-27T07:00:00.000Z",
+      "title": "QCOM stock rises 11.6% on AI demand, major ByteDance deal, and management buyback - eciks.org",
+      "source": "eciks.org",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYmhyX0ZqZU9aUHFsc2F1N0xkRWVOblBVTXoxTGwyS09NUGt1TU9JajhmUjhHeklYOEJDUUJ0SzN2NmdOQ1g1TTZRSnlCbEpVald1dzY0Q3JXNDZHc2ZLTGNoMjZBSHBsVU4tY0s0M3Nhd2VwYXNEdjB0Q09Pa0k1NHVIRFRjdHNWNFRTcHhfSU5yYnlSTmlZX1pDS29WUE1vYnZUUGx2WWpKOEU?oc=5",
+      "summary": "QCOM stock rises 11.6% on AI demand, major ByteDance deal, and management buyback eciks.org",
+      "impact": "回购是员工期权/股份更直接的流动性参考；关键是回购价是否覆盖行权价、税费和汇率成本。",
+      "category": "buyback",
+      "confidence": "low"
+    },
+    {
+      "id": "monitor-dd9d1386418d",
+      "date": "2026-05-21T07:00:00.000Z",
+      "title": "Tether's $500 Billion Valuation: Surpassing OpenAI and ByteDance - But Is It Justified? - WuBlockchain",
+      "source": "WuBlockchain",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA3NzlmRFk3XzRENmlGQk4yTW1RRWZaZUFQNFhrd3FPdzVvRWhaZEFiaGg1am1zUHB0cDRCY2VxUl8zRzNlSFRySTJUMTYxUjFhclZHaVpqa25lTlN1aWFOUEpDZW9sTWgxTkZlUXlyQ2FNc1ZUeHotUFBycw?oc=5",
+      "summary": "Tether's $500 Billion Valuation: Surpassing OpenAI and ByteDance - But Is It Justified? WuBlockchain",
+      "impact": "估值上行会提高纸面价值，但二级市场成交不等于个人可兑现期权价格。",
+      "category": "valuation",
+      "confidence": "low"
+    },
+    {
+      "id": "monitor-b8aee4f52b31",
+      "date": "2026-05-08T07:00:00.000Z",
+      "title": "字节跳动成立抖音集团 或在香港上市 - 证券时报",
+      "source": "证券时报",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRzkzM1hWd1F1Wk9OWXFxekpsWFZaVXhmVVNPdHZ4R1ZQWWZ5eWhLX1BwUjg5WGlUY0lwLUVoOHFiT2lfUFBzUFpUMDA4YnJTWXNjLUljYmVFaC1peXFDU0c0X196NjhZbDZkOFVuQXo1NEVVT3gxNUNrdGJLZHR1Q2hyXzhadDVkZXViX1lMUFBSTU1MTjY1dWQ1bE91RS1DSjZHOA?oc=5",
+      "summary": "字节跳动成立抖音集团 或在香港上市 证券时报",
+      "impact": "与 IPO 预期相关，但需要确认是否出现正式文件。",
+      "category": "ipo",
+      "confidence": "low"
+    },
+    {
+      "id": "monitor-b95ef66eff97",
+      "date": "2026-04-20T07:00:00.000Z",
+      "title": "字节跳动李亮：网传2025年利润下降系会计准则数据 受期权成本影响明显 - 华尔街见闻",
+      "source": "华尔街见闻",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fTFdwZGp5bG9qX0JpTHY5Um9Fdl9ueUpzcWpkem9ZNkRfZmN0NWRMbmh0dVVrMHVPNGhTdWFzcDlzWVdwX2JMVGFiWENRRHhqaHpn?oc=5",
+      "summary": "字节跳动李亮：网传2025年利润下降系会计准则数据 受期权成本影响明显 华尔街见闻",
+      "impact": "回购是员工期权/股份更直接的流动性参考；关键是回购价是否覆盖行权价、税费和汇率成本。",
+      "category": "buyback",
+      "confidence": "low"
+    },
+    {
+      "id": "monitor-81bdaa38a3a6",
+      "date": "2026-04-20T07:00:00.000Z",
+      "title": "抖音李亮回应“字节净利下滑70%”：除新兴业务投资增大，还有优先股和期权成本变动因素 - thepaper.cn",
+      "source": "thepaper.cn",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0QmgtQkJrY1NUdGttTV8xWS0xQURYX2h1UHRSZEdDOUtVZV9ESVRBLXB3aUQ2WmtTMVczU3hPMW5OQXhHZ21saDBGMXllQVAzSC1aM2xpamFmbW50bkE?oc=5",
+      "summary": "抖音李亮回应“字节净利下滑70%”：除新兴业务投资增大，还有优先股和期权成本变动因素 thepaper.cn",
+      "impact": "回购是员工期权/股份更直接的流动性参考；关键是回购价是否覆盖行权价、税费和汇率成本。",
+      "category": "buyback",
+      "confidence": "low"
+    },
+    {
+      "id": "monitor-82804f4c985f",
+      "date": "2026-04-17T07:00:00.000Z",
+      "title": "Growth Dragons Weekly: China GDP Grew 5%, CATL Begins Mining, ByteDance Builds AI Hospital and HK's Biggest IPO Coming Soon - Growth Dragons",
+      "source": "Growth Dragons",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5KVXdIekZfbm5GZXo5eVBpNzM1UWVxTzN5R1VjY2d3czhGcHdNYm0yZXNoUDFWTUk5cDFKdXVjUGhNcVJnWG5WM25EVUhZSVRuSkJTd0NhMzN0b2VJTVMyUjAwYkdoQ21ONmZJVXEweVNRdDdXNkNSTmUyd3J2QQ?oc=5",
+      "summary": "Growth Dragons Weekly: China GDP Grew 5%, CATL Begins Mining, ByteDance Builds AI Hospital and HK's Biggest IPO Coming Soon Growth Dragons",
+      "impact": "与 IPO 预期相关，但需要确认是否出现正式文件。",
+      "category": "ipo",
+      "confidence": "low"
+    },
+    {
+      "id": "monitor-5b9ec4b38a42",
+      "date": "2026-04-16T07:00:00.000Z",
+      "title": "比授予价提高 30.8%，消息称字节跳动启动“豆包股”首次回购 - 新浪财经",
+      "source": "新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zbi11Y0ZMYlo2TEdqVkVVR2FCZUxUdXZOSU54blVha0hJRzdDOEdLWGtiYi1PaTBvZkdwcUV2TThSRW1PNlhvbWdFZG1JZlV4aDBNT2VsM2JYMEhocXJhYlNITV9GMGVQXy10em9naXdyMmNLYjlzbHBqQzk1ajA?oc=5",
+      "summary": "比授予价提高 30.8%，消息称字节跳动启动“豆包股”首次回购 新浪财经",
+      "impact": "回购是员工期权/股份更直接的流动性参考；关键是回购价是否覆盖行权价、税费和汇率成本。",
+      "category": "buyback",
+      "confidence": "low"
+    },
+    {
+      "id": "monitor-cf89f21cdb79",
+      "date": "2026-04-16T07:00:00.000Z",
+      "title": "字节跳动启动“豆包股”首次回购；Anthropic估值达到约8000亿美元；Snap宣布计划裁员约1000人 | 日报 - 电子工程专辑",
+      "source": "电子工程专辑",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9YeGxfazB6MXJmdE9nazlKQnMxbUJlVHhMY3llZmxfcGl0d1JYSWVqWkhnWVJkQ3hQY3daeDRvdHlCRV93RUFMelJvSG1QN0Z5cERF?oc=5",
+      "summary": "字节跳动启动“豆包股”首次回购；Anthropic估值达到约8000亿美元；Snap宣布计划裁员约1000人 | 日报 电子工程专辑",
+      "impact": "回购是员工期权/股份更直接的流动性参考；关键是回购价是否覆盖行权价、税费和汇率成本。",
+      "category": "buyback",
+      "confidence": "low"
+    },
+    {
+      "id": "monitor-seed-ft-20260416",
+      "date": "2026-04-16T04:00:22.000Z",
+      "title": "FT 称英国投资人通过二级市场建立超过 5 亿美元的 ByteDance 持仓",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/b4b172fa-47a7-464e-92f0-73f3c7d055b7",
+      "summary": "报道称 Future Positive Global 的 Fred Blackford 自上一年起在二级市场买入 ByteDance 股份，并称公司估值从低于 3000 亿美元升至接近 6000 亿美元。报道同时指出，ByteDance 何时、在哪里上市仍不明确。",
+      "impact": "二级市场估值上行有利于期权纸面价值，但仍不是员工可兑现价格；IPO 时间未被确认。",
+      "category": "valuation",
+      "confidence": "medium"
+    },
+    {
+      "id": "monitor-d0f779e9fde1",
+      "date": "2026-04-15T07:00:00.000Z",
+      "title": "字节跳动新一轮期权回购价格再创新高：在职每股 229.5 美元，离职每股 201.96 美元 - 新浪财经",
+      "source": "新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xajNpRE1SVUllQXVBaFpCQTNYaUFlcFZSeE0tb29ZT0JCQk1URUN3V1ZKMmxXZVFkSGZfMHZPSGdsQzZxZXhQdHBTaFR2V0stUzVwdDljSm1uS3ZwTU9td040bHVISnB2NTd3R2Z6ekNyNkxHVWw3OVRMYzFkUEk?oc=5",
+      "summary": "字节跳动新一轮期权回购价格再创新高：在职每股 229.5 美元，离职每股 201.96 美元 新浪财经",
+      "impact": "回购是员工期权/股份更直接的流动性参考；关键是回购价是否覆盖行权价、税费和汇率成本。",
+      "category": "buyback",
+      "confidence": "low"
+    },
+    {
+      "id": "monitor-e62771d9656b",
+      "date": "2026-04-15T07:00:00.000Z",
+      "title": "字节跳动估值 6000 亿美元！已超腾讯、阿里市值 - 新浪财经",
+      "source": "新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBDUWJmVHZFdmsxNG8wN2JOSTlKRHRYWG8xWWpnam1NeW10YUw2Yk5pcVE2ZjdvbHFxLW9ERVFRX1M1MTN6VzhhVlBpcHVLMkhMc0V1bzl1NUM3Tk5TeVNpZnZsUWFqRUhNQnRlUkZxS2R5SDBnckE?oc=5",
+      "summary": "字节跳动估值 6000 亿美元！已超腾讯、阿里市值 新浪财经",
+      "impact": "估值上行会提高纸面价值，但二级市场成交不等于个人可兑现期权价格。",
+      "category": "valuation",
+      "confidence": "low"
+    },
+    {
+      "id": "monitor-8e2416bf3993",
+      "date": "2026-04-14T07:00:00.000Z",
+      "title": "6,000亿美元估值的字节跳动：投资者在买什么？ - 新浪财经",
+      "source": "新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBXSW1WTHZLdnNYNTZIMnJYdXRtZE9CZ1haT2xraUhmMlJFek01Mzc1Wm9vTDhOdUlkWGZUZ0trU1oyTWpyRkxTdE5semhWeEZKUzJoZVZLTGZmQUhSZzJZbFVRQlg1eE9ubHMzTzhlZThTUGwwMGc?oc=5",
+      "summary": "6,000亿美元估值的字节跳动：投资者在买什么？ 新浪财经",
+      "impact": "估值上行会提高纸面价值，但二级市场成交不等于个人可兑现期权价格。",
+      "category": "valuation",
+      "confidence": "low"
+    },
+    {
+      "id": "monitor-ecdfa78dedcd",
+      "date": "2026-04-08T07:00:00.000Z",
+      "title": "ByteDance valuation exceeds US$600 billion after proposed equity sale: sources - South China Morning Post",
+      "source": "South China Morning Post",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSTdSdjFFcV9tSFVGN2NLczVlZzNmRDZTc0d4ME5TZ3FhXzh0cEFYVDQ4ZUl3c3BkNDJ1cTkyVlJmVFZ5V3dIMDJJU0lPYnktTmdsU1M3OVZWODBPSHJpNTlQbE9uWmR2X2cyd2tmWUMxNHNIWHVMUnVKUEdfeDNJbWt0aTBDRVhCWnZCRUd4LU00SktSQVZDOWhLeFJONy0ycVZVa1Fpb19GdkEzVjhmZVowZzY5Tk5iRS1ocmJZOHNjZ2R0NlpCZVJB0gHKAUFVX3lxTE90ZXpuekxKRkdkbC1ZTFhRcEE0a3gzY2tvQ3pZZGZCYk5EUUxLOFdCdks4UHhCaFRmcl9rNWd6SFRXRnAtcTFFSFZjbl9oWDQ5OXYxR1NVdFdIUjFYRWFaN1M4dERpSkM2VW9yTTlXNEVWc1phaHB5OEtaREtYZEt3OGtBSExTcEdYRE1pZVkwcjNod0NaVkxidVNPNnF4cWMyZDVZZHlVR1J5dWVIdDlGemVGSTlQcmIwbFdZWkl6RkhrdFNKMlZuUHc?oc=5",
+      "summary": "ByteDance valuation exceeds US$600 billion after proposed equity sale: sources South China Morning Post",
+      "impact": "估值上行会提高纸面价值，但二级市场成交不等于个人可兑现期权价格。",
+      "category": "valuation",
+      "confidence": "medium"
+    },
+    {
+      "id": "monitor-69891d09ecc6",
+      "date": "2026-04-08T07:00:00.000Z",
+      "title": "ByteDance valuation tops $600b on proposed equity sale: sources - Tech in Asia",
+      "source": "Tech in Asia",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVjdUZE1wZm96THdyU3gtRnMtM0RHNkVfVTFtNmFpZ2Z5aGVSNlBpYlNpQlhFS0gtaTlSY1o2bk5mdEstQXo5UzRYS2hjT0dDcmxSeXdkSTd4MUp4c1VrOUs5SmJyc0Yyai13d2pvZGFYeThWVG1yc1RSZF9BOE5MOXQyeG9MMHZ6Mmc?oc=5",
+      "summary": "ByteDance valuation tops $600b on proposed equity sale: sources Tech in Asia",
+      "impact": "估值上行会提高纸面价值，但二级市场成交不等于个人可兑现期权价格。",
+      "category": "valuation",
+      "confidence": "low"
+    }
+  ],
+  "prediction": {
+    "label": "上市信号：低",
+    "window": "12 个月内不确定，继续等正式文件",
+    "confidence": "medium",
+    "rationale": "公开报道仍强调上市时间和地点不明确，二级市场交易不能替代 IPO 信号。"
+  },
+  "recommendation": {
+    "action": "默认观望；有回购窗口时分批处理已归属部分",
+    "stance": "neutral",
+    "reason": "目前更强的是估值/回购/监管边际改善信号，而不是正式 IPO 信号。保留选择权通常优于仅因传闻提前全额行权。",
+    "checklist": [
+      "若公司回购价扣除行权价、税费和汇率成本后仍有足够安全垫，可考虑卖出或回购一部分已归属份额。",
+      "若现金压力或税务不确定，优先延后行权。",
+      "避免把个人流动性押在单一 IPO 时间点上。"
+    ],
+    "sourceTitle": "日经：字节跳动暂不考虑上市 估值有望破万亿美元 - cnBeta.COM",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OQ2RwV0dEemJoSEJ6TDh6ZF9DZmVEcTdhVjgtRk00ak1lTkU3RlI5QmNzb2N2bjctZTA3RWN6TElQQXF1b0o0U2lhWTdJOUdRLUE?oc=5"
+  },
+  "sources": [
+    {
+      "title": "日经：字节跳动暂不考虑上市 估值有望破万亿美元 - cnBeta.COM",
+      "source": "cnBeta.COM",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OQ2RwV0dEemJoSEJ6TDh6ZF9DZmVEcTdhVjgtRk00ak1lTkU3RlI5QmNzb2N2bjctZTA3RWN6TElQQXF1b0o0U2lhWTdJOUdRLUE?oc=5",
+      "date": "2026-06-22T05:01:51.000Z"
+    },
+    {
+      "title": "消息称字节跳动暂不考虑上市 - 搜狐网",
+      "source": "搜狐网",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOa2ZSbElIaDE0NzdSUkUxN0I1R2ktLVFoVmdCTEJEVktHT0Ezd0ZOQTJOYzJLeXZwVlFIYnB0TGU4TVZMNnRkcjVSYjE3UGpQODdYLVlXX2V1LWJZZDBLbGpKUmZSTWF6SDd3dzNBLTFzTHU3WTBVS1dYQTdPOS1yOGliNUtPWE1E?oc=5",
+      "date": "2026-06-22T01:58:24.000Z"
+    },
+    {
+      "title": "ByteDance sidelines listing as China's first $1 trillion valuation nears - Nikkei Asia",
+      "source": "Nikkei Asia",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPS1dUODJTVU1QVmE5bnBBaDhSRFhtdVRpaXh0X3BVSG5ZM2dBNmo2OERZV1MtLWZaR3h0c19GX3lvak1kSHhhZUhSX1VXclpNakNnejRWTTE3T0RKYUJSWHFFdklMaGdXbW50elAwQlZpTGNPTFA3VW42WVgxZjNPSXBuWUdDcTBJODc2b1E5TXkzVGs1RzVHajZtLVhRbFFOd0loZDlR?oc=5",
+      "date": "2026-06-21T20:05:00.000Z"
+    },
+    {
+      "title": "Baidu’s (BIDU) Kunlunxin Chip Unit Draws ByteDance Interest Ahead of Potential IPO - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQckVFeW43Y0Zpb0h0TTRLeEdMb05lSGtQRmp4MnBkNG9nU3gwYzZmRUM2dGJCOFBIVVJScnJMMUxnU25YVGVFTjV0S2hWejRGWlk2TFhEYzNZQzJBX2cwTkd2SG16YzltbW81aVlMSjYybHNjSlc0SUdWMWZHUzQtTlJ0Y1RzeXI3bWtGMHdTZTFTZHZ1Q25JRzV3?oc=5",
+      "date": "2026-06-18T21:17:44.000Z"
+    },
+    {
+      "title": "TikTok owner ByteDance sets valuation at over $330 billion as revenue grows, sources say",
+      "source": "Bing News",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6a38e79bddf84f7d810e5571cfd70709&url=https%3a%2f%2fwww.asahi.com%2fajw%2farticles%2f15992668&c=14374335387555910697&mkt=ja-jp",
+      "date": "2026-06-18T17:00:00.000Z"
+    },
+    {
+      "title": "“近亿元年薪入职字节”刷屏？官方回应：假的，但四年后未必不可能|字节跳动|抖音|李亮|DeepSeek|期权_手机新浪网 - 新浪财经",
+      "source": "新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMirwVBVV95cUxNQmpVSVZwa0RUbG5xeHRManQ1dnFVQVVtVDNoa3Rvc3BuY3d4Y21aYU9CWlhPNjU5QW1CMVpISG9adUhobk1ZbzFLSXE1VC1wWWlFWUFGVWdVZE1IdFZvMDEyRkpHQXJFaU43eVhPbDN5enY2aWZsN2xiYTdZbmxIVm1RWDBkSzBfNXd2U2pMOW9vQmdGczBiQTlXQVRodHhuUHRwMEJhLVc2SXNHWk5kcXg0VGpYVUVuRVdlNXl3c0RXcTZhMXZ6NlJTdlJFUHp6OGZ3ek9kVlRTcGhyeEFFaGR3YkNoc2NWM2tpWUJKaURBX3U4N0JpcVpzRW5aNlZGZkZrZUVteUZ5bV82MGdTQjVQdHVjMzBYYVllSUx1ZkdkLWZlTURiMEwtV21tZDJBX1NMN0pYdDJ3QXdINk1uemlPSVRYc2hvU0xoVlI0SnV1Uzlyak9OWUtZalJpLVdwS2VCQWhycnVsVC11TlRMVEc1QXNzYlpybzFIM0JSMnprbDZOUHYzSkMwdG1LZlFCcVlldXBpZXV2OEt5MHV1TDVPVktoZ0g5M2MxTHR5SnNYSzVsX2M1Mmxjc01DUVcyb25ZMGl3Nm52R25aZ01USFJ2ZVhacmlXTkZUSEJxNWowR3NUZmRjNk1nV2pnalR0MTR3QU4tclV0cDdNR0EweUI2LTFEaERfLWdXd0VMX2pTN2duanBrQkNJT3gwNFo0cXRmT0xHc2lQZFhyeWhuQ2puUFpsbElQYkNjZDRFdGR0Qm1USGVMSWNPQWhRSGN4clNrMGVCNjB0bC1mRE4zSUV0R2JuaEljU0NmUXVya293TzI1Y3pLMnVMUGdSLVhmN1RxbkFMZE1pVGFlODdpckZLRzRtMVpjQ1RFTk1kYk1rOFlSVlpyekxTYmx1bGc?oc=5",
+      "date": "2026-06-14T13:31:19.000Z"
+    },
+    {
+      "title": "Zhang Yiming overtakes Mukesh Ambani as ByteDance valuation surges",
+      "source": "Bing News",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6a38e79bddf84f7d810e5571cfd70709&url=https%3a%2f%2fwww.thehindubusinessline.com%2fnews%2fzhang-yiming-overtakes-mukesh-ambani-as-bytedance-valuation-surges%2farticle71055387.ece&c=14648325498280802249&mkt=ja-jp",
+      "date": "2026-06-03T02:04:00.000Z"
+    },
+    {
+      "title": "QCOM stock rises 11.6% on AI demand, major ByteDance deal, and management buyback - eciks.org",
+      "source": "eciks.org",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYmhyX0ZqZU9aUHFsc2F1N0xkRWVOblBVTXoxTGwyS09NUGt1TU9JajhmUjhHeklYOEJDUUJ0SzN2NmdOQ1g1TTZRSnlCbEpVald1dzY0Q3JXNDZHc2ZLTGNoMjZBSHBsVU4tY0s0M3Nhd2VwYXNEdjB0Q09Pa0k1NHVIRFRjdHNWNFRTcHhfSU5yYnlSTmlZX1pDS29WUE1vYnZUUGx2WWpKOEU?oc=5",
+      "date": "2026-05-27T07:00:00.000Z"
+    }
+  ],
+  "disclaimer": "公开渠道无法验证员工个人期权行权价、归属、税务和锁定期。本页面是信息监控和决策辅助，不构成个性化投资、税务或法律建议。",
+  "refresh": {
+    "source": "live",
+    "lastAttemptAt": "2026-06-22T07:43:22.859Z",
+    "lastSuccessAt": "2026-06-22T07:43:23.812Z",
+    "errors": [],
+    "feedsChecked": 3,
+    "fetchedItems": 24
+  }
+}
