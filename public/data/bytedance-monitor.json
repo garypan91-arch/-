@@ -1,7 +1,7 @@
 {
   "version": 1,
   "title": "字节 IPO / 期权监控",
-  "updatedAt": "2026-06-22T07:43:23.819Z",
+  "updatedAt": "2026-06-22T08:12:00.016Z",
   "asOf": "2026-06-22",
   "refreshCadenceMinutes": 30,
   "price": {
@@ -59,11 +59,11 @@
       "confidence": "low"
     },
     {
-      "id": "monitor-d084583803fe",
+      "id": "monitor-ec4684c63213",
       "date": "2026-06-18T17:00:00.000Z",
       "title": "TikTok owner ByteDance sets valuation at over $330 billion as revenue grows, sources say",
       "source": "Bing News",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6a38e79bddf84f7d810e5571cfd70709&url=https%3a%2f%2fwww.asahi.com%2fajw%2farticles%2f15992668&c=14374335387555910697&mkt=ja-jp",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6a38ee4f4fef4d0da7ca3fc4398611a1&url=https%3a%2f%2fwww.asahi.com%2fajw%2farticles%2f15992668&c=14374335387555910697&mkt=ja-jp",
       "summary": "HONG KONG--ByteDance, the owner of short-video app TikTok, is set to launch a new employee share buyback that will value the Chinese technology giant at more than $330 billion, driven by continued ...",
       "impact": "回购是员工期权/股份更直接的流动性参考；关键是回购价是否覆盖行权价、税费和汇率成本。",
       "category": "buyback",
@@ -81,11 +81,11 @@
       "confidence": "low"
     },
     {
-      "id": "monitor-7fe352deb33e",
+      "id": "monitor-5f100209eeb8",
       "date": "2026-06-03T02:04:00.000Z",
       "title": "Zhang Yiming overtakes Mukesh Ambani as ByteDance valuation surges",
       "source": "Bing News",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6a38e79bddf84f7d810e5571cfd70709&url=https%3a%2f%2fwww.thehindubusinessline.com%2fnews%2fzhang-yiming-overtakes-mukesh-ambani-as-bytedance-valuation-surges%2farticle71055387.ece&c=14648325498280802249&mkt=ja-jp",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6a38ee4f4fef4d0da7ca3fc4398611a1&url=https%3a%2f%2fwww.thehindubusinessline.com%2fnews%2fzhang-yiming-overtakes-mukesh-ambani-as-bytedance-valuation-surges%2farticle71055387.ece&c=14648325498280802249&mkt=ja-jp",
       "summary": "Zhang Yiming surpassed Mukesh Ambani to become Asia’s second-richest person after a rise in ByteDance Ltd.’s valuation and further progress in the Chinese firm’s AI ambitions. Zhang’s net worth ...",
       "impact": "估值上行会提高纸面价值，但二级市场成交不等于个人可兑现期权价格。",
       "category": "valuation",
@@ -292,7 +292,7 @@
     {
       "title": "TikTok owner ByteDance sets valuation at over $330 billion as revenue grows, sources say",
       "source": "Bing News",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6a38e79bddf84f7d810e5571cfd70709&url=https%3a%2f%2fwww.asahi.com%2fajw%2farticles%2f15992668&c=14374335387555910697&mkt=ja-jp",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6a38ee4f4fef4d0da7ca3fc4398611a1&url=https%3a%2f%2fwww.asahi.com%2fajw%2farticles%2f15992668&c=14374335387555910697&mkt=ja-jp",
       "date": "2026-06-18T17:00:00.000Z"
     },
     {
@@ -304,7 +304,7 @@
     {
       "title": "Zhang Yiming overtakes Mukesh Ambani as ByteDance valuation surges",
       "source": "Bing News",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6a38e79bddf84f7d810e5571cfd70709&url=https%3a%2f%2fwww.thehindubusinessline.com%2fnews%2fzhang-yiming-overtakes-mukesh-ambani-as-bytedance-valuation-surges%2farticle71055387.ece&c=14648325498280802249&mkt=ja-jp",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6a38ee4f4fef4d0da7ca3fc4398611a1&url=https%3a%2f%2fwww.thehindubusinessline.com%2fnews%2fzhang-yiming-overtakes-mukesh-ambani-as-bytedance-valuation-surges%2farticle71055387.ece&c=14648325498280802249&mkt=ja-jp",
       "date": "2026-06-03T02:04:00.000Z"
     },
     {
@@ -317,8 +317,8 @@
   "disclaimer": "公开渠道无法验证员工个人期权行权价、归属、税务和锁定期。本页面是信息监控和决策辅助，不构成个性化投资、税务或法律建议。",
   "refresh": {
     "source": "live",
-    "lastAttemptAt": "2026-06-22T07:43:22.859Z",
-    "lastSuccessAt": "2026-06-22T07:43:23.812Z",
+    "lastAttemptAt": "2026-06-22T08:11:58.115Z",
+    "lastSuccessAt": "2026-06-22T08:11:59.991Z",
     "errors": [],
     "feedsChecked": 3,
     "fetchedItems": 24

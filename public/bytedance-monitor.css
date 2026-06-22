@@ -165,6 +165,7 @@ h2 {
 }
 
 .price-strip,
+.chart-panel,
 .news-detail,
 .operation-section,
 .history-panel {
@@ -334,10 +335,147 @@ h2 {
 }
 
 .news-detail,
+.chart-panel,
 .operation-section,
 .history-panel {
   background: var(--panel);
   backdrop-filter: blur(20px);
+}
+
+.chart-section {
+  margin-bottom: 24px;
+}
+
+.chart-panel {
+  min-height: 400px;
+  padding: 26px 28px 24px;
+}
+
+.chart-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 10px;
+}
+
+.chart-head strong {
+  display: block;
+  margin-top: 8px;
+  color: #111113;
+  font-size: 32px;
+  font-weight: 760;
+  line-height: 1.1;
+  letter-spacing: 0;
+}
+
+.chart-legend {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.chart-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 30px;
+}
+
+.legend-line {
+  width: 24px;
+  height: 3px;
+  border-radius: 999px;
+}
+
+.legend-line.is-active {
+  background: var(--blue);
+}
+
+.legend-line.is-departed {
+  background: var(--amber);
+}
+
+.price-chart {
+  width: 100%;
+  min-height: 270px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.82), rgba(255, 255, 255, 0.48));
+}
+
+.price-chart svg {
+  display: block;
+  width: 100%;
+  height: 280px;
+}
+
+.chart-grid {
+  stroke: rgba(0, 0, 0, 0.08);
+  stroke-width: 1;
+}
+
+.chart-axis,
+.chart-date {
+  fill: var(--quiet);
+  font-size: 13px;
+}
+
+.chart-line-active,
+.chart-line-departed {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.chart-line-active {
+  stroke: var(--blue);
+  stroke-width: 5;
+}
+
+.chart-line-departed {
+  stroke: var(--amber);
+  stroke-width: 4;
+  stroke-dasharray: 8 8;
+}
+
+.chart-point circle {
+  stroke: #fff;
+  stroke-width: 3;
+}
+
+.chart-point.active circle {
+  fill: var(--blue);
+}
+
+.chart-point.departed circle {
+  fill: var(--amber);
+}
+
+.chart-point text {
+  fill: #111113;
+  font-size: 14px;
+  font-weight: 720;
+}
+
+.chart-summary {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 14px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.chart-summary strong {
+  color: var(--green-dark);
+  font-size: 18px;
 }
 
 .news-detail {
@@ -590,9 +728,18 @@ h2 {
   }
 
   .news-detail,
+  .chart-panel,
   .operation-section {
     min-height: 0;
     padding: 20px;
+  }
+
+  .chart-head {
+    display: grid;
+  }
+
+  .chart-legend {
+    justify-content: flex-start;
   }
 
   .operation-grid {
